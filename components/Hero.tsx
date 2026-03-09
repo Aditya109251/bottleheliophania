@@ -78,7 +78,7 @@ export default function Hero() {
             </Link>
 
             <a
-              href="https://drive.google.com/file/d/1ydEgELlMAWGmNxTwOM0CLVl7ao7_NYIO/view"
+              href="https://drive.google.com/file/d/1KSN4V3-uR0BBvlMSIuNuXe9r_HxOod8z/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
               className="px-8 py-3 border-2 border-white text-white rounded-full font-semibold hover:bg-white hover:text-black transition"

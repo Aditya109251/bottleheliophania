@@ -10,20 +10,20 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@react-three/drei": "9.122.0",
-    "@react-three/fiber": "8.18.0",
-    "@supabase/supabase-js": "^2.87.1",
-    "framer-motion": "^10.16.16",
-    "next": "^14.2.5",
-    "react": "18.2.0",
-    "react-dom": "18.2.0",
-    "three": "^0.164.0",
-    "three-mesh-bvh": "0.8.0"
+    "@react-three/drei": "^9.122.0",
+    "@react-three/fiber": "^9.1.4",
+    "@supabase/supabase-js": "^2.48.1",
+    "framer-motion": "^12.4.7",
+    "next": "^16.1.6",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "three": "^0.174.0",
+    "three-mesh-bvh": "^0.8.2"
   },
   "devDependencies": {
     "@types/node": "^20.17.6",
-    "@types/react": "^18.3.18",
-    "@types/react-dom": "^18.3.5",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
     "autoprefixer": "^10.4.17",
     "eslint": "^9.15.0",
     "eslint-config-next": "15.1.3",
